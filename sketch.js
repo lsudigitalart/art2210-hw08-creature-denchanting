@@ -1,30 +1,30 @@
 let colorIndex = 0;
 let bodyColors = [
-    [200, 160, 100], // tan (original)
-    [255, 182, 193], // light pink
-    [173, 216, 230], // light blue
-    [144, 238, 144], // light green
-    [255, 218, 185], // peach
-    [221, 160, 221], // plum
-    [255, 255, 150], // light yellow
-    [255, 160, 122], // light coral
-    [176, 196, 222], // light steel blue
-    [216, 191, 216], // thistle
-    [255, 228, 225], // misty rose
-    [230, 230, 250], // lavender
-    [255, 239, 213], // papaya whip
-    [152, 251, 152], // pale green
-    [255, 192, 203], // pink
-    [255, 228, 181], // moccasin
-    [175, 238, 238], // pale turquoise
-    [255, 240, 245], // lavender blush
-    [240, 230, 140], // khaki
-    [255, 250, 205], // lemon chiffon
-    [224, 255, 255], // light cyan
-    [250, 235, 215], // antique white
-    [255, 228, 196], // bisque
-    [189, 252, 201], // mint green
-    [255, 179, 186]  // light salmon
+    [200, 160, 100], // original color
+    [255, 182, 193], 
+    [173, 216, 230], 
+    [144, 238, 144], 
+    [255, 218, 185],
+    [221, 160, 221], 
+    [255, 255, 150],
+    [255, 160, 122],
+    [176, 196, 222],
+    [216, 191, 216],
+    [255, 228, 225],
+    [230, 230, 250],
+    [255, 239, 213],
+    [152, 251, 152],
+    [255, 192, 203],
+    [255, 228, 181],
+    [175, 238, 238],
+    [255, 240, 245],
+    [240, 230, 140],
+    [255, 250, 205],
+    [224, 255, 255],
+    [250, 235, 215],
+    [255, 228, 196], 
+    [189, 252, 201], 
+    [255, 179, 186] 
 ];
 
 function setup () {
@@ -34,10 +34,10 @@ function setup () {
 function draw () {
     background(50);
     
-    // Center the creature
+    // Center Pou
     translate(width / 2, height / 2);
     
-    // Body (rounded triangle/teardrop shape) - wider at bottom with rounded corners
+    // Body 
     fill(bodyColors[colorIndex]);
     stroke(0);
     strokeWeight(8);
@@ -82,7 +82,7 @@ function draw () {
     strokeWeight(6);
     line(-30, 20, 30, 20);
     
-    // Name above character
+    // Name
     fill(255);
     noStroke();
     textAlign(CENTER, CENTER);
